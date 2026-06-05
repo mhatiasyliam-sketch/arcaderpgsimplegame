@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcade RPG Megagame</title>
+    <style>
+        /* Elimina márgenes y barras de desplazamiento molestas */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #111318;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+        }
+        #setupMenu {
+            position: absolute;
+            background: rgba(15, 15, 25, 0.95);
+            border: 3px solid #3498db;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #3498db;
+            z-index: 10;
+            color: white;
+        }
+        .btn {
+            background: #2980b9;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .btn:hover { background: #3498db; }
+        canvas {
+            background-color: #0d0e12;
+            border: 3px solid #2c3e50;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="setupMenu">
+        <h2>ELIJE TU CLASE</h2>
+        <button class="btn" onclick="iniciarConClase('guerrero')">GUERRERO (+Vida)</button>
+        <button class="btn" onclick="iniciarConClase('mago')">MAGO (Disparo Triple)</button>
+        <button class="btn" onclick="iniciarConClase('explorador')">EXPLORADOR (Veloz)</button>
+    </div>
+
+    <!-- El tamaño real lo maneja el código de abajo dinámicamente -->
+    <canvas id="pantallaJuego"></canvas>
+
+    <script src="codigo.js"></script>
+</body>
+</html>
